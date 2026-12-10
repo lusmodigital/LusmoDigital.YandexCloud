@@ -1,0 +1,42 @@
+{
+  "site": "",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/2017/03/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/author/admin/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}

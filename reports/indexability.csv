@@ -1,0 +1,7 @@
+url,rel,score,verdict,failing
+/,index.html,82,WORTHY,sitemap;title;meta_description;structured_data
+/2017/03/,2017/03/index.html,72,NOT-INDEXABLE,canonical;sitemap;word_count;meta_description;structured_data
+/2017/03/09/hello-world/,2017/03/09/hello-world/index.html,82,WORTHY,sitemap;word_count;meta_description;structured_data
+/author/admin/,author/admin/index.html,72,NOT-INDEXABLE,canonical;sitemap;word_count;meta_description;structured_data
+/category/uncategorized/,category/uncategorized/index.html,72,NOT-INDEXABLE,canonical;sitemap;word_count;meta_description;structured_data
+/sample-page/,sample-page/index.html,82,WORTHY,sitemap;word_count;meta_description;structured_data
